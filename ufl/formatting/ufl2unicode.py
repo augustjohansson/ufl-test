@@ -238,6 +238,7 @@ integral_type_to_codim = {
     "overlap": 0,
     "interface": 1,
     "cutcell": 0,
+    "exterior_cut_facet": 1,
 }
 
 integral_symbols = {
@@ -250,6 +251,7 @@ integral_symbols = {
     "overlap": UC.integral,
     "interface": UC.integral,
     "cutcell": UC.integral,
+    "exterior_cut_facet": UC.integral_surface,
 }
 
 integral_postfixes = {
@@ -262,6 +264,7 @@ integral_postfixes = {
     "overlap": "overlap",
     "interface": "interface",
     "cutcell": "cutcell",
+    "exterior_cut_facet": "ext",
 }
 
 

@@ -55,7 +55,8 @@ def test_construct_forms_from_default_measures():
     assert dC.integral_type() == "cutcell"
     assert dO.integral_type() == "overlap"
     assert dI.integral_type() == "interface"
-
+    assert dsC.integral_type() == "exterior_cut_facet"
+    
     # TODO: Remove firedrake hacks:
     assert ds_b.integral_type() == "exterior_facet_bottom"
     assert ds_t.integral_type() == "exterior_facet_top"
