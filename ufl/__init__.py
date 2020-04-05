@@ -422,7 +422,7 @@ __all__ = as_native_strings([
     'replace', 'replace_integral_domains', 'derivative', 'action', 'energy_norm', 'rhs', 'lhs', 'extract_blocks',
     'system', 'functional', 'adjoint', 'sensitivity_rhs',
     'dx', 'ds', 'dS', 'dP',
-    'dc', 'dC', 'dO', 'dI', 'dX',
+    'dc', 'dC', 'dO', 'dI', 'dX', 'dsC', 
     'ds_b', 'ds_t', 'ds_tb', 'ds_v', 'dS_h', 'dS_v',
     'vertex', 'interval', 'triangle', 'tetrahedron',
     'quadrilateral', 'hexahedron', 'facet',

@@ -61,7 +61,8 @@ _integral_types = [
     ("cutcell", "dC"),                # Over a cell with some part cut away (run-time quadrature points)
     ("interface", "dI"),              # Over a facet fragment overlapping with two or more cells (run-time quadrature points)
     ("overlap", "dO"),                # Over a cell fragment overlapping with two or more cells (run-time quadrature points)
-
+    ("exterior_cut_facet", "dsC"), # Like dC but for exterior facets
+    
     # === Firedrake specific hacks on the way out:
     # TODO: Remove these, firedrake can use metadata instead
     # and create the measure objects in firedrake:
