@@ -38,7 +38,7 @@ ds_tb = ds_b + ds_t  # noqa: F821
 
 # Default measure dX including both uncut and cut cells
 dX = dx + dC  # noqa: F821
-dss = ds + dC
+dsX = ds + dsC
 
 # Create objects for builtin known cell types
 vertex = Cell("vertex", 0)

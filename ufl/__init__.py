@@ -363,7 +363,7 @@ from ufl.objects import (
     quadrilateral, hexahedron, facet,
     i, j, k, l, p, q, r, s,
     dx, ds, dS, dP,
-    dc, dC, dO, dI, dX, dss, 
+    dc, dC, dO, dI, dX, dsX, dsC,
     ds_b, ds_t, ds_tb, ds_v, dS_h, dS_v
 )
 
