@@ -12,11 +12,11 @@ This chapter explains how UFL forms and expressions are represented
 in detail. Most operations are mirrored by a representation class,
 e.g., ``Sum`` and ``Product``, which are subclasses
 of ``Expr``.  You can import all of them from the submodule
-``ufl.classes`` by
+``ufl_legacy.classes`` by
 
 ::
 
-  from ufl.classes import *
+  from ufl_legacy.classes import *
 
 Structure of a form
 ===================
@@ -185,3 +185,4 @@ could be merged into the class hierarchy, but other properties like how
 to map a UFL type to some ``ffc`` or ``dolfin`` type cannot be part of
 UFL. So before adding a new class, consider that doing so may require
 changes in multiple algorithms and even other projects.
+>>>>>>> legacy/main

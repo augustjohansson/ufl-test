@@ -5,7 +5,7 @@
 
 import pytest
 
-from ufl import *
+from ufl_legacy import *
 
 all_cells = (interval, triangle, tetrahedron, quadrilateral, hexahedron)
 
@@ -80,7 +80,7 @@ def test_tensor_symmetry():
 
 
 def test_mixed_tensor_symmetries():
-    from ufl.algorithms import expand_indices, expand_compounds
+    from ufl_legacy.algorithms import expand_indices, expand_compounds
 
     S = FiniteElement('CG', triangle, 1)
     V = VectorElement('CG', triangle, 1)
@@ -119,6 +119,14 @@ def test_vector_bdm():
         element = VectorElement("BDM", cell, 1)
         assert element.value_shape(), (dim == dim)
         assert element == eval(repr(element))
+
+
+def test_mtw():
+    cell = triangle
+    element = FiniteElement("MTW", cell, 3)
+    assert element.value_shape() == (cell.geometric_dimension(), )
+    assert element == eval(repr(element))
+    assert element.mapping() == "contravariant Piola"
 
 
 def test_mixed():
@@ -198,4 +206,26 @@ def test_radau():
         assert element == eval(repr(element))
 
         element = FiniteElement("Radau", cell, degree)
+        assert element == eval(repr(element))
+
+
+def test_mse():
+    for degree in (2, 3, 4, 5):
+        element = FiniteElement('EGL', interval, degree)
+        assert element == eval(repr(element))
+
+        element = FiniteElement('EGL-Edge', interval, degree - 1)
+        assert element == eval(repr(element))
+
+        element = FiniteElement('EGL-Edge L2', interval, degree - 1)
+        assert element == eval(repr(element))
+
+    for degree in (1, 2, 3, 4, 5):
+        element = FiniteElement('GLL', interval, degree)
+        assert element == eval(repr(element))
+
+        element = FiniteElement('GLL-Edge', interval, degree - 1)
+        assert element == eval(repr(element))
+
+        element = FiniteElement('GLL-Edge L2', interval, degree - 1)
         assert element == eval(repr(element))
