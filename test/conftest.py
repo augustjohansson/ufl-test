@@ -41,9 +41,7 @@ class Tester:
         self.assertEqual(value.ufl_index_dimensions, expected.ufl_index_dimensions)
 
     def assertSameIndices(self, expr, free_indices):
-        self.assertEqual(
-            expr.ufl_free_indices, tuple(sorted(i.count() for i in free_indices))
-        )
+        self.assertEqual(expr.ufl_free_indices, tuple(sorted(i.count() for i in free_indices)))
 
     def assertEqualAfterPreprocessing(self, a, b):
         a2 = compute_form_data(a * dx).preprocessed_form

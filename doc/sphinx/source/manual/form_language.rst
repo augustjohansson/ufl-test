@@ -1785,4 +1785,3 @@ list with the forms and elements to export can be defined. Simply write
 
 at the end of the file to export the elements and forms held by these
 variables.
->>>>>>> legacy/main

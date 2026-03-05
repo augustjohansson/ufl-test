@@ -572,4 +572,3 @@ the UFL mailing list.
 
 ..
     %TODO: Modify rest of FFC example forms to UFL syntax and add here.
->>>>>>> legacy/main

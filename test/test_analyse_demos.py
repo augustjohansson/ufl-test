@@ -16,7 +16,7 @@ def get_demo_filenames():
     filenames = sorted(
         set(glob(os.path.join(demodir, "*.py")))
         - set(glob(os.path.join(demodir, "_*.py")))
-    )
+        )
     return filenames
 
 

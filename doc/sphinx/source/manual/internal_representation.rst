@@ -185,4 +185,3 @@ could be merged into the class hierarchy, but other properties like how
 to map a UFL type to some ``ffc`` or ``dolfin`` type cannot be part of
 UFL. So before adding a new class, consider that doing so may require
 changes in multiple algorithms and even other projects.
->>>>>>> legacy/main

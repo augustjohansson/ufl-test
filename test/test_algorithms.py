@@ -142,4 +142,3 @@ def test_adjoint():
     d = adjoint(b)
     d_arg_degrees = [arg.ufl_element().degree() for arg in extract_arguments(d)]
     assert d_arg_degrees == [2, 1]
->>>>>>> legacy/main

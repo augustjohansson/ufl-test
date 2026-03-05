@@ -503,4 +503,3 @@ the spatial coordinates. This is done simply by
 ::
 
   P = partition(G)
-

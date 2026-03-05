@@ -74,7 +74,7 @@ def test_elem_mult_on_matrices(self):
     x, y = SpatialCoordinate(triangle)
     A = as_matrix(((x, y), (3, 4)))
     B = as_matrix(((4, 5), (y, x)))
-    self.assertEqual(elem_mult(A, B), as_matrix(((4 * x, 5 * y), (3 * y, 4 * x))))
+    self.assertEqual(elem_mult(A, B), as_matrix(((4*x, 5*y), (3*y, 4*x))))
 
     x, y = SpatialCoordinate(triangle)
     A = as_matrix(((x, y), (3, 4)))
@@ -86,15 +86,12 @@ def test_elem_div(self):
     x, y, z = SpatialCoordinate(tetrahedron)
     A = as_matrix(((x, y, z), (3, 4, 5)))
     B = as_matrix(((7, 8, 9), (z, x, y)))
-    self.assertEqual(
-        elem_div(A, B), as_matrix(((x / 7, y / 8, z / 9), (3 / z, 4 / x, 5 / y)))
-    )
+    self.assertEqual(elem_div(A, B), as_matrix(((x/7, y/8, z/9), (3/z, 4/x, 5/y))))
 
 
 def test_elem_op(self):
     x, y, z = SpatialCoordinate(tetrahedron)
     A = as_matrix(((x, y, z), (3, 4, 5)))
-    self.assertEqual(
-        elem_op(sin, A), as_matrix(((sin(x), sin(y), sin(z)), (sin(3), sin(4), sin(5))))
-    )
+    self.assertEqual(elem_op(sin, A), as_matrix(((sin(x), sin(y), sin(z)),
+                                                 (sin(3), sin(4), sin(5)))))
     self.assertEqual(elem_op(sin, A).dx(0).ufl_shape, (2, 3))
